@@ -180,7 +180,7 @@ python -m goofish_agent analyze --input D:\my-data
 **只有这一个 skill，而且是能力手册不是流程单**：命令怎么调、参数含义、返回哪些字段、
 每种错误该做什么——没有「必须按这个顺序」的步骤。怎么组合由智能体自己判断。
 
-`AGENTS.md` 给了 30 秒上手的摘要。
+`AGENTS.md` 开头是 30 秒上手摘要，其余是**开发这个仓库的协作约定**（分层、功能闭环、F 编号登记、验证门槛、Git 纪律）。
 
 ## 文档
 
@@ -192,6 +192,7 @@ python -m goofish_agent analyze --input D:\my-data
 | [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) | 分层结构、数据流、改哪里要注意、离线测试 |
 | [docs/LIMITS.md](docs/LIMITS.md) | 支持与不支持、已知限制、兼容性约定 |
 | [docs/REFERENCE.md](docs/REFERENCE.md) | 定价与文案经验（选读，与工具使用无关） |
+| [AGENTS.md](AGENTS.md) | 开发协作约定：分层、功能闭环、功能编号登记、验证门槛、Git 纪律 |
 
 ## 开发
 
